@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "sprinthud",
+  "version": "1.1.0",
+  "name": "Sprint HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.sprinthud.SprintHud"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
